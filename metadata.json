@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Remix: Local Service Connect",
+  "description": "A modern service marketplace platform connecting customers with local service providers like plumbers, electricians, and more.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
